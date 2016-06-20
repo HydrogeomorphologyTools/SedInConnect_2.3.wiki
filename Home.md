@@ -1,1 +1,5 @@
-Welcome to the SedInConnect_2.3 wiki!
+**Welcome to the SedInConnect 2.x wiki!**
+
+[[images/Guidelines_SedInConnect.png]]
+
+

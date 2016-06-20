@@ -1,0 +1,1 @@
+In the following part of the document the stand-alone application "SedInConnect" is described in detail along with the installation requirements, the main features and the implementation and usage procedure.
